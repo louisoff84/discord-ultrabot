@@ -1,0 +1,241 @@
+2025-08-10 14:38:48,934 - __main__ - ERROR - DISCORD_TOKEN environment variable not found!
+2025-08-10 14:38:48,934 - __main__ - ERROR - Please set your Discord bot token in the environment variables.
+2025-08-10 14:39:04,604 - __main__ - ERROR - DISCORD_TOKEN environment variable not found!
+2025-08-10 14:39:04,604 - __main__ - ERROR - Please set your Discord bot token in the environment variables.
+2025-08-10 14:45:23,146 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 14:45:23,146 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 14:45:23,146 - discord.client - INFO - logging in using static token
+2025-08-10 14:45:23,146 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 14:45:23,147 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 14:45:23,147 - discord.client - INFO - logging in using static token
+2025-08-10 14:45:23,932 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 14:45:24,430 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 14:46:16,050 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 14:46:16,050 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 14:46:16,050 - discord.client - INFO - logging in using static token
+2025-08-10 14:46:53,919 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 14:46:54,134 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 14:47:21,464 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 14:47:21,465 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 14:47:21,466 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 14:47:21,466 - discord.client - INFO - logging in using static token
+2025-08-10 14:47:21,466 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 14:47:21,466 - discord.client - INFO - logging in using static token
+2025-08-10 14:47:22,313 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 14:47:22,490 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 14:48:22,333 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 14:48:22,556 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 14:49:36,070 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 14:49:36,070 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 14:49:36,070 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 14:49:36,070 - discord.client - INFO - logging in using static token
+2025-08-10 14:49:36,070 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 14:49:36,070 - discord.client - INFO - logging in using static token
+2025-08-10 14:49:36,615 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 14:49:36,816 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 14:50:36,793 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 14:50:36,970 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 14:50:48,194 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 14:50:48,195 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 14:50:48,196 - discord.client - INFO - logging in using static token
+2025-08-10 14:50:48,243 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 14:50:48,243 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 14:50:48,243 - discord.client - INFO - logging in using static token
+2025-08-10 14:50:48,877 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 14:50:49,325 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 14:51:49,020 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 14:51:50,829 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 16:10:15,396 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:10:15,397 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:10:15,397 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:10:15,397 - discord.client - INFO - logging in using static token
+2025-08-10 16:10:15,399 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:10:15,399 - discord.client - INFO - logging in using static token
+2025-08-10 16:10:16,416 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 16:10:16,619 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 16:10:54,274 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:10:54,274 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:10:54,274 - discord.client - INFO - logging in using static token
+2025-08-10 16:11:40,415 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:11:40,415 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:11:40,415 - discord.client - INFO - logging in using static token
+2025-08-10 16:11:40,420 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:11:40,420 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:11:40,420 - discord.client - INFO - logging in using static token
+2025-08-10 16:11:40,927 - discord.http - WARNING - We are being rate limited. PUT https://discord.com/api/v10/applications/1404113034716254299/commands responded with 429. Retrying in 5.05 seconds.
+2025-08-10 16:12:16,139 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 16:12:16,313 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 16:12:46,114 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 16:12:46,336 - __main__ - ERROR - An error occurred: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-10 16:16:09,699 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:16:09,701 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:16:09,702 - discord.client - INFO - logging in using static token
+2025-08-10 16:16:09,702 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-08-10 16:16:10,411 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 16:16:10,635 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 3f81b849ec76883385ba8560a42e8b8a).
+2025-08-10 16:16:12,639 - bot.bot - INFO - bot1404113034716254299#1376 has connected to Discord!
+2025-08-10 16:16:12,639 - bot.bot - INFO - Bot is in 1 guild(s)
+2025-08-10 16:22:20,575 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:22:20,576 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:22:20,576 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:22:20,576 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:22:20,576 - discord.client - INFO - logging in using static token
+2025-08-10 16:22:20,576 - discord.client - INFO - logging in using static token
+2025-08-10 16:22:20,576 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-08-10 16:22:20,576 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-08-10 16:22:21,655 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 16:22:21,923 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: c0c7732f5a87d6d2d54c4d10620b545b).
+2025-08-10 16:22:23,926 - bot.bot - INFO - bot1404113034716254299#1376 has connected to Discord!
+2025-08-10 16:22:23,926 - bot.bot - INFO - Bot is in 1 guild(s)
+2025-08-10 16:23:21,446 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 16:23:21,690 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: feba1aa651d24bceee699cd277cef5e7).
+2025-08-10 16:23:23,693 - bot.bot - INFO - bot1404113034716254299#1376 has connected to Discord!
+2025-08-10 16:23:23,693 - bot.bot - INFO - Bot is in 1 guild(s)
+2025-08-10 16:25:20,241 - discord.app_commands.tree - ERROR - Ignoring exception in command 'fact'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 857, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/bot/commands/fun.py", line 55, in fact
+    await interaction.response.send_message(embed=embed)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 1004, in send_message
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 883, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 876, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'fact' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-10 16:27:14,852 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:27:14,853 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:27:14,853 - discord.client - INFO - logging in using static token
+2025-08-10 16:27:14,853 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-08-10 16:27:15,099 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:27:15,099 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:27:15,099 - discord.client - INFO - logging in using static token
+2025-08-10 16:27:15,099 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-08-10 16:27:15,521 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 16:27:15,924 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 1a3f2e841d2256842fc02fc786720c52).
+2025-08-10 16:27:17,929 - bot.bot - INFO - bot1404113034716254299#1376 has connected to Discord!
+2025-08-10 16:27:17,930 - bot.bot - INFO - Bot is in 1 guild(s)
+2025-08-10 16:27:58,417 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:27:58,417 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:27:58,418 - discord.client - INFO - logging in using static token
+2025-08-10 16:27:58,418 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-08-10 16:28:15,458 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 16:28:15,645 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 8b7afbeabaf1e45c9b91ea40bb8564e7).
+2025-08-10 16:28:17,648 - bot.bot - INFO - bot1404113034716254299#1376 has connected to Discord!
+2025-08-10 16:28:17,648 - bot.bot - INFO - Bot is in 1 guild(s)
+2025-08-10 16:28:45,693 - bot.bot - INFO - Synced 17 command(s)
+2025-08-10 16:28:45,887 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 994e857c7e7797f4f4d1dea1e31f73db).
+2025-08-10 16:28:47,899 - bot.bot - INFO - bot1404113034716254299#1376 has connected to Discord!
+2025-08-10 16:28:47,899 - bot.bot - INFO - Bot is in 1 guild(s)
+2025-08-10 16:45:33,674 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:45:33,674 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:45:33,674 - discord.client - INFO - logging in using static token
+2025-08-10 16:45:33,674 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-08-10 16:45:33,710 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:45:33,711 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:45:33,711 - discord.client - INFO - logging in using static token
+2025-08-10 16:45:33,711 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-08-10 16:45:34,700 - bot.bot - INFO - Synced 24 command(s)
+2025-08-10 16:45:34,906 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: c1f5d8c44407bfda747e89b2cb1cf8d0).
+2025-08-10 16:45:36,927 - bot.bot - INFO - bot1404113034716254299#1376 has connected to Discord!
+2025-08-10 16:45:36,927 - bot.bot - INFO - Bot is in 1 guild(s)
+2025-08-10 16:46:35,564 - bot.bot - INFO - Synced 24 command(s)
+2025-08-10 16:46:35,770 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: b51beb06e4147f01fcb55b5cf4ba87ee).
+2025-08-10 16:46:37,774 - bot.bot - INFO - bot1404113034716254299#1376 has connected to Discord!
+2025-08-10 16:46:37,774 - bot.bot - INFO - Bot is in 1 guild(s)
+2025-08-10 16:46:42,838 - discord.app_commands.tree - ERROR - Ignoring exception in command 'rps'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 857, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/bot/commands/fun.py", line 198, in rock_paper_scissors
+    await interaction.response.send_message(embed=embed)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 1004, in send_message
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 883, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 876, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'rps' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-10 16:46:59,348 - discord.app_commands.tree - ERROR - Ignoring exception in command 'rps'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 857, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/bot/commands/fun.py", line 198, in rock_paper_scissors
+    await interaction.response.send_message(embed=embed)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 1004, in send_message
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 883, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 876, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'rps' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-10 16:47:07,853 - discord.app_commands.tree - ERROR - Ignoring exception in command 'rps'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 857, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/bot/commands/fun.py", line 198, in rock_paper_scissors
+    await interaction.response.send_message(embed=embed)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 1004, in send_message
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 883, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 876, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'rps' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-10 16:51:56,398 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-10 16:51:56,398 - __main__ - INFO - Starting Community Discord Bot...
+2025-08-10 16:51:56,398 - discord.client - INFO - logging in using static token
+2025-08-10 16:51:56,398 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-08-10 16:51:57,009 - bot.bot - INFO - Synced 24 command(s)
+2025-08-10 16:51:57,258 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: fdb937e92da459e54d403de91a0e924e).
+2025-08-10 16:51:59,265 - bot.bot - INFO - bot1404113034716254299#1376 has connected to Discord!
+2025-08-10 16:51:59,265 - bot.bot - INFO - Bot is in 1 guild(s)
